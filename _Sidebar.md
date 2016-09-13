@@ -1,2 +1,2 @@
-[Top Page](https://github.com/everysh95/OpenCodeLibrary/wiki/Welcome-to-the-Open-Code-Library-wiki!)  
+[Top Page](https://github.com/everysh95/OpenCodeLibrary/wiki/Home)  
 [Algorithm](https://github.com/everysh95/OpenCodeLibrary/wiki/Algorithm)  
