@@ -6,7 +6,7 @@ This encryption system algorithm is obtained by utilizing the fact that a set of
 1. The target clear text add decoy codes;
 1. The set of code word encode the text.
 1. The encoded code add random noise.
-1. If The target clear text equals what The set of code word decrypt,encryption successful.
+1. If The target clear text equals what the set of code word decrypt,encryption successful.
 
 ##Decryption Algorithm
 
